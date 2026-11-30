@@ -1,0 +1,13 @@
+
+# Arquivos executáveis
+*.exe
+
+# Arquivos intermediários de compilação
+*.o
+*.obj
+
+# Arquivos de depuração
+*.pdb
+
+# Diretórios de compilação
+build/
